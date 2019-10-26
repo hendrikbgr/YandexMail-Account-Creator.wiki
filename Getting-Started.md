@@ -1,0 +1,1 @@
+To get started you will need to have a few things installed before hand so we can run the script correctly.
