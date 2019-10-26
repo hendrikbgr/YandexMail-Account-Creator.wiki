@@ -1,1 +1,1 @@
-Welcome to the ProtonMail-Account-Creator wiki!
+Welcome to the ProtonMail Account Creator wiki.
